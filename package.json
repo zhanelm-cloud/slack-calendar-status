@@ -1,0 +1,12 @@
+{
+  "name": "slack-calendar-status",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "status.js",
+  "scripts": {
+    "start": "node status.js"
+  },
+  "dependencies": {
+    "node-ical": "^0.15.0"
+  }
+}
